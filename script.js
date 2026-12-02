@@ -3,21 +3,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
     links.forEach(link => {
         link.addEventListener("click", (evento) => {
-            evento.preventDefault();
+            const destino = link.getAttribute("href");
 
-            // Remove o destaque roxo de todos os links
-            links.forEach(item => item.classList.remove("ativo"));
+            // Aplica rolagem suave APENAS se for um link interno (começa com #)
+            if (destino.startsWith("#")) {
+                evento.preventDefault();
+                
+                links.forEach(item => item.classList.remove("ativo"));
+                link.classList.add("ativo");
 
-            // Adiciona o destaque roxo no link clicado
-            link.classList.add("ativo");
-
-            // Faz a página rolar suavemente até a seção correspondente
-            const idDestino = link.getAttribute("href");
-            const secaoDestino = document.querySelector(idDestino);
-
-            if (secaoDestino) {
-                secaoDestino.scrollIntoView({ behavior: "smooth" });
+                const secaoDestino = document.querySelector(destino);
+                if (secaoDestino) {
+                    secaoDestino.scrollIntoView({ behavior: "smooth" });
+                }
             }
+            // Se for um link externo (http/https), o navegador abrirá normalmente!
         });
     });
 });
+
