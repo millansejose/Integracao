@@ -4,45 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto Integrador</title>
-    <!-- Link para o arquivo CSS separado -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Barra de Acessibilidade -->
+    <div class="barra-acessibilidade" role="region" aria-label="Menu de Acessibilidade">
+        <span>Acessibilidade:</span>
+        <button id="btn-aumentar-fonte" title="Aumentar tamanho do texto">A+</button>
+        <button id="btn-diminuir-fonte" title="Diminuir tamanho do texto">A-</button>
+        <button id="btn-resetar-fonte" title="Tamanho padrão do texto">A</button>
+        <button id="btn-contraste" title="Alternar modo de alto contraste">Alto Contraste</button>
+    </div>
+
     <!-- Cabeçalho -->
     <header>
-        <h1>Projeto Integrador</h1>
-       <nav>
-    <ul>
-        <li><a href="https://pixel-perfect-echo-3019.lovable.app/#inicio" target="_blank" id="link-programacao">Programação</a></li>
-        <li><a href="https://lovable.app" target="_blank" rel="noopener noreferrer" id="link-fisica">Física e tecnociência</a></li>
-    </ul>
-      </nav>
-
+        <h1>Projeto Integrador<span>.</span></h1>
+        <nav>
+            <ul>
+                <li><a href="https://pixel-perfect-echo-3019.lovable.app/#inicio" target="_blank" rel="noopener noreferrer" id="link-programacao">Programação</a></li>
+                <li><a href="https://pixel-perfect-scene-2352.lovable.app/" target="_blank" rel="noopener noreferrer" id="link-fisica">Física e Tecnociência</a></li>
+            </ul>
+        </nav>
     </header>
 
     <!-- Corpo do Site -->
     <main>
         <h2>Bem-vindo ao Projeto Integrador</h2>
-        <p>Integração entre lógica computacional e fenômenos físicos aplicados na prática.</p>
+        <p>Integração entre lógica computacional, robótica, acessibilidade e fenômenos físicos aplicados na prática.</p>
         
         <!-- Imagem de Programação -->
         <img 
             src="imagem1.png" 
-            alt="Tela com código de programação" 
+            alt="Tela de computador exibindo linhas de código de programação" 
             class="imagem-programacao"
         >
 
         <!-- Seção de Programação -->
         <section id="programacao">
             <h3>Programação</h3>
-            <p>Desenvolvimento de algoritmos, estruturação de dados e construção de interfaces interativas para análise de resultados.</p>
+            <p>Desenvolvimento de algoritmos em Python, lógica computacional, segurança digital e interfaces interativas.</p>
         </section>
 
         <!-- Seção de Física -->
         <section id="fisica">
-            <h3>Física</h3>
-            <p>Estudo das leis da mecânica, cálculos de movimento, energia e experimentação científica aplicada ao projeto.</p>
+            <h3>Física e Tecnociência</h3>
+            <p>Estudo das leis da física, circuitos eletrônicos, robótica e tecnologias assistivas para inclusão.</p>
         </section>
     </main>
 
@@ -52,7 +59,7 @@
         <div class="footer-direita">2026</div>
     </footer>
 
-    <!-- Link para o arquivo JavaScript separado -->
     <script src="script.js"></script>
 </body>
 </html>
+
