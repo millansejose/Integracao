@@ -157,28 +157,28 @@ section p {
     color: #cbd5e1;
 }
 
-/* Rodapé Rolândia 2026 */
+
+
+/* Correção definitiva do rodapé */
 footer {
-    width: 100%;
-    box-sizing: border-box;
-    background-color: #1a1a2e;
-    color: #ffffff;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    margin: 0;
-    gap: 6px;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    text-transform: none !important;
+    background-color: #0c121e !important;
+    color: #e2e8f0 !important;
+    padding: 20px !important;
+    gap: 8px !important;
 }
 
 footer p {
-    width: 100%;
-    margin: 0;
-    text-align: center;
+    margin: 0 !important;
+    width: 100% !important;
+    text-align: center !important;
 }
-
 
 
 
