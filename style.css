@@ -159,17 +159,21 @@ section p {
 
 /* Rodapé Rolândia 2026 */
 footer {
-background-color: #1a1a2e; /* Cor única desejada */
-    display: flex;
-    width: 100%;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    background-color: #1a1a2e; /* Cor única desejada */
     color: #ffffff;
-    margin-top: auto;
-    border-top: 1px solid #1e293b;
-  text-align: center;
+    display: flex;
+    flex-direction: column; /* Coloca um item embaixo do outro */
+    align-items: center;    /* Centraliza horizontalmente */
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 6px;               /* Espaço entre os parágrafos */
 }
+
+footer p {
+    margin: 0;
+}
+
 
 
 
