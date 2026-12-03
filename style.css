@@ -196,15 +196,11 @@ body.alto-contraste header,
 body.alto-contraste main,
 body.alto-contraste section,
 body.alto-contraste .barra-acessibilidade,
-body.alto-contraste .footer-esquerda {
+body.alto-contraste .footer {
     background-color: #000000 !important;
     border-color: #ffffff !important;
 }
 
-body.alto-contraste .footer-direita {
-    background-color: #ffff00 !important;
-    color: #000000 !important;
-}
 
 body.alto-contraste h1,
 body.alto-contraste h2,
