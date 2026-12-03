@@ -157,8 +157,9 @@ section p {
     color: #cbd5e1;
 }
 
-/* Rodapé Rolândia 2026 
+/* Rodapé Rolândia 2026 */
 footer {
+background-color: #1a1a2e; /* Cor única desejada */
     display: flex;
     width: 100%;
     font-weight: bold;
@@ -167,18 +168,10 @@ footer {
     color: #ffffff;
     margin-top: auto;
     border-top: 1px solid #1e293b;
-}*/
-
-footer {
-    background-color: #1a1a2e; /* Cor única desejada */
-    color: #ffffff;
-    text-align: center;
-    padding: 20px;
+  text-align: center;
 }
 
-footer p {
-    margin: 4px 0;
-}
+
 
 
 /* =========================================
